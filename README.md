@@ -53,4 +53,6 @@ Building a scheduled pipeline that pulls county wine sales, purchasing, and inve
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/mario-perez-34b23b3b6
+- LinkedIn: https://www.linkedin.com/in/marioperez3526
+- Portfolio: https://mydatafolio.com/p/mario-perez
+- Email: pmario3526@gmail.com
