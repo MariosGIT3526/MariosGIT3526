@@ -1,13 +1,13 @@
 # Hi, I'm Mario 👋
 
-I'm a Computer Science student (Data Science minor) at CSUSB who turns messy, real-world data into dashboards, forecasts, and recommendations that answer business questions.
+I'm a 2026 CSUSB Computer Science graduate (Data Science minor) who turns messy, real-world data into dashboards, forecasts, and recommendations that answer business questions.
 
 ## About Me
 
-- 🎓 Computer Science student with a Data Science minor at CSUSB
+- 🎓 B.S. in Computer Science with a Data Science minor, CSUSB (2026)
 - 📊 Interested in data analytics, business intelligence, and machine learning, especially in sports and business
 - 🛠️ Currently building an automated wine sales and inventory pipeline with Python, PostgreSQL, and dbt
-- 📜 DataCamp certified: Data Scientist in Python, Associate Data Scientist in Python
+- 📜 DataCamp certified: Data Scientist Associate, Data Scientist in Python, Associate Data Scientist in Python
 - 🚀 Open to Data Analyst, BI Analyst, and Data Scientist roles in Southern California and remote
 
 ## Skills
